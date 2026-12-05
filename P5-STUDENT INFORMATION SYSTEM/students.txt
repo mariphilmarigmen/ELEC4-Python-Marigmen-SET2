@@ -1,0 +1,5 @@
+001|Maphil Marigmen|IV-BSIT-B|90.0
+002|Mamaril, Mary Jane DG.|IV-BSIT-C|89.0
+003|Ovido, Mariella H.|IV-BSIT-C|90.0
+004|Dominguez, Aron Jay N.|IV-BSIT-C|90.0
+005|Esguerra, Michael P. |IV-BSIT-C|88.0
